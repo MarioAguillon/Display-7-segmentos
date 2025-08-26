@@ -1,0 +1,65 @@
+Algoritmo Display7Segmentos
+	// Variables para cada segmento (1=encendido, 0=apagado)
+	Definir A, B, C, D, E, F, G Como Entero
+
+	// Ejemplo: aquí puedes cambiar los valores para probar
+	// Prueba con 1 y 0 en cada segmento
+	A <- 1
+	B <- 1
+	C <- 1
+	D <- 1
+	E <- 1
+	F <- 1
+	G <- 0
+
+	// Número 0
+	Si (A=1 y B=1 y C=1 y D=1 y E=1 y F=1 y G=0) Entonces
+		Escribir "El número es 0"
+	FinSi
+
+	// Número 1
+	Si (A=0 y B=1 y C=1 y D=0 y E=0 y F=0 y G=0) Entonces
+		Escribir "El número es 1"
+	FinSi
+
+	// Número 2
+	Si (A=1 y B=1 y C=0 y D=1 y E=1 y F=0 y G=1) Entonces
+		Escribir "El número es 2"
+	FinSi
+
+	// Número 3
+	Si (A=1 y B=1 y C=1 y D=1 y E=0 y F=0 y G=1) Entonces
+		Escribir "El número es 3"
+	FinSi
+
+	// Número 4
+	Si (A=0 y B=1 y C=1 y D=0 y E=0 y F=1 y G=1) Entonces
+		Escribir "El número es 4"
+	FinSi
+
+	// Número 5
+	Si (A=1 y B=0 y C=1 y D=1 y E=0 y F=1 y G=1) Entonces
+		Escribir "El número es 5"
+	FinSi
+
+	// Número 6
+	Si (A=1 y B=0 y C=1 y D=1 y E=1 y F=1 y G=1) Entonces
+		Escribir "El número es 6"
+	FinSi
+
+	// Número 7
+	Si (A=1 y B=1 y C=1 y D=0 y E=0 y F=0 y G=0) Entonces
+		Escribir "El número es 7"
+	FinSi
+
+	// Número 8
+	Si (A=1 y B=1 y C=1 y D=1 y E=1 y F=1 y G=1) Entonces
+		Escribir "El número es 8"
+	FinSi
+
+	// Número 9
+	Si (A=1 y B=1 y C=1 y D=1 y E=0 y F=1 y G=1) Entonces
+		Escribir "El número es 9"
+	FinSi
+
+FinAlgoritmo
